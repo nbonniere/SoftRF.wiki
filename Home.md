@@ -1,6 +1,6 @@
 SoftRF - M5Stack Core-2 version
 
-![Comparison with Mark II](https://github.com/nbonniere/SoftRF/blob/master/documents/images/M5Stack_SoftRF.jpg)
+![Comparison with Mark II](https://github.com/nbonniere/SoftRF/blob/M5stack_SoftRF/documents/images/M5Stack_SoftRF.jpg)
 
 ## Documentation
 
